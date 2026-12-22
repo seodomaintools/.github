@@ -14,12 +14,17 @@ The complete code for our browser-based image converter. It opens JPEG, PNG, Web
 
 Results from our checks of the 10,000 most-used domains, as CSV and JSON files. Among them:
 
-- 16.7% of the sites we could read block GPTBot, OpenAI's crawler
+- 16.7% of the sites we could read block GPTBot, OpenAI's training crawler, but only 6.8% block the one behind ChatGPT search
 - 61.3% of domains that receive mail tell other mail servers to quarantine or reject fakes
 - 65.1% of home pages have exactly one H1 heading
 - 11.1% of home pages have no meta description
+- Only 33.7% of home pages have all six SEO basics in place
 
 You can use the numbers anywhere, as long as you credit SEODomainTools with a link.
+
+## Charts You Can Use
+
+Writing about AI crawlers or email security? [Internet Pulse](https://seodomaintools.com/research/pulse/) checks 1,000 of the most-used sites every day, and its charts can go on your own page. They update by themselves. The report pages have single figures you can embed too.
 
 ## Good Places to Start
 
