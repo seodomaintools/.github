@@ -1,48 +1,50 @@
-# SEODomainTools
+# <img src="img/ic-mark.svg" width="42" alt=""> SEODomainTools
 
-Almost 80 free tools for checking a domain name, a website or an email setup. Each one tells you what it found, whether it matters and what to fix first.
+Free tools that check a domain name, a website or an email setup, then tell you in plain words what's wrong and what to fix first.
 
-**Website:** [seodomaintools.com](https://seodomaintools.com)
+Most website problems have boring causes. A certificate ran out. An email record has one typo. A robots.txt line from launch week is still telling Google to stay away. The facts are all public, but the usual tools hand you a wall of codes and leave the rest to you. We'd rather say "this is broken, here's the fix" and stop there.
 
-## What's on GitHub
+**[Open SEODomainTools](https://seodomaintools.com/)**. Almost 80 tools, no account needed.
 
-### [image-optimizer](https://github.com/seodomaintools/image-optimizer)
+<img src="img/front.webp" width="900" alt="Three dials from our checks of the most-used domains: 16.7% block GPTBot, 61.3% enforce DMARC against fake email, and 33.7% of home pages have six SEO basics in place">
 
-The complete code for our browser-based image converter. It opens JPEG, PNG, WebP, AVIF, GIF, BMP and SVG, then saves smaller copies. We published it so you can confirm for yourself that your images never leave your device.
+## <img src="img/ic-folder.svg" width="28" alt=""> The Two Projects Here
 
-### [research-data](https://github.com/seodomaintools/research-data)
+### <img src="img/ic-chart.svg" width="24" alt=""> [Research Data](https://github.com/seodomaintools/research-data)
 
-Results from our checks of the 10,000 most-used domains, as CSV and JSON files. Among them:
+How do the busiest sites on the web handle AI crawlers, fake email and basic SEO? We checked 10,000 domains and put the results in small files anyone can use. Writers can quote them. Developers can chart them. The scripts behind the home page numbers are there too, so you can run the same check yourself.
 
-- 16.7% of the sites we could read block GPTBot, OpenAI's training crawler, but only 6.8% block the one behind ChatGPT search
-- 61.3% of domains that receive mail tell other mail servers to quarantine or reject fakes
-- 65.1% of home pages have exactly one H1 heading
-- 11.1% of home pages have no meta description
-- Only 33.7% of home pages have all six SEO basics in place
+### <img src="img/ic-image.svg" width="24" alt=""> [Image Optimizer](https://github.com/seodomaintools/image-optimizer)
 
-You can use the numbers anywhere, as long as you credit SEODomainTools with a link.
+It shrinks photos for a website without sending them anywhere. Plenty of tools say that. We put the code out so you don't have to take our word for it.
 
-## Charts You Can Use
+## <img src="img/ic-search.svg" width="28" alt=""> What Surprised Us
 
-Writing about AI crawlers or email security? [Internet Pulse](https://seodomaintools.com/research/pulse/) checks 1,000 of the most-used sites every day, and its charts can go on your own page. They update by themselves. The report pages have single figures you can embed too.
+- **Sites block AI training far more than AI search.** 16.7% keep out GPTBot, which gathers training data. Only 6.8% keep out the crawler behind ChatGPT search.
+- **Fake email is still easy to send for a lot of domains.** 17.1% of domains that receive mail have no DMARC record, and another 21.4% have one that only watches.
+- **Two out of three home pages miss a basic.** Just 33.7% have a sensible title, a description, one main heading, a canonical tag, a phone-friendly setup and a language set.
+- **One in nine has no meta description.** That's 448 of the 4,031 home pages we could read.
 
-## Good Places to Start
+## <img src="img/ic-wrench.svg" width="28" alt=""> Got a Problem Right Now?
 
-| If You Want To | Try |
+| What's Happening | Start With |
 |---|---|
-| Find out if a name is taken, and what it costs to register | [Domain Availability Checker](https://seodomaintools.com/domain-availability-checker/) |
-| See what's holding a page back in search | [Domain SEO Checker](https://seodomaintools.com/domain-seo-checker/) |
-| Find out why email lands in spam | [Email DNS Checker](https://seodomaintools.com/email-dns-checker/) |
-| See which AI crawlers a site lets in | [AI Crawler Checker](https://seodomaintools.com/ai-crawler-checker/) |
-| Look up a domain's DNS records | [DNS Lookup](https://seodomaintools.com/dns-lookup/) |
-| Check a certificate before it expires | [SSL Checker](https://seodomaintools.com/ssl-checker/) |
+| My email lands in spam | [Email DNS Checker](https://seodomaintools.com/email-dns-checker/) |
+| My page doesn't show up in search | [Domain SEO Checker](https://seodomaintools.com/domain-seo-checker/) |
+| I want to know which AI crawlers I let in | [AI Crawler Checker](https://seodomaintools.com/ai-crawler-checker/) |
+| I need a name that isn't taken | [Domain Availability Checker](https://seodomaintools.com/domain-availability-checker/) |
 
-There's also a page for [every domain extension](https://seodomaintools.com/domain-extensions/), and [the full list of tools](https://seodomaintools.com/tools/).
+## <img src="img/ic-source.svg" width="28" alt=""> Where the Answers Come From
 
-## Where Our Answers Come From
+| For | We Ask |
+|---|---|
+| DNS and email records | Public DNS, live, at the moment you check |
+| Who registered a domain, and when it expires | The registry that runs that extension |
+| Certificates, redirects and page checks | The website itself |
+| The most-used domains in our reports | The [Tranco list](https://tranco-list.eu/) |
 
-The tools ask the source directly: the domain's own name servers, the registry that runs the extension, or the website itself. When a check can't get an answer, it says so and doesn't guess. [How We Know](https://seodomaintools.com/how-we-know/) lists the source behind each tool.
+If a source doesn't answer, the tool says it doesn't know. [How We Know](https://seodomaintools.com/how-we-know/) names the source for every tool.
 
-## Questions and Corrections
+## <img src="img/ic-flag.svg" width="28" alt=""> Found Something Wrong?
 
-Open an issue in either repository, or use the [contact page](https://seodomaintools.com/contact/). If a number is wrong, we want to hear about it.
+Open an issue on either project and tell us what you expected to see. We fix mistakes and say what changed. The website's own code isn't on GitHub, but you can report a problem with the site here too, or through the [contact page](https://seodomaintools.com/contact/).
